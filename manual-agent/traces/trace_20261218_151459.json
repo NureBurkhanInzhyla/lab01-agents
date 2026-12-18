@@ -1,0 +1,29 @@
+{
+  "goal": "Розкажи про таблицю рішень",
+  "stop_reason": "max_steps",
+  "steps": 2,
+  "llm_calls": 2,
+  "final_answer": "Агент зупинився: вичерпано ліміт кроків (2) без фінальної відповіді.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_test_technique",
+      "arguments": {
+        "name": "decision-table"
+      },
+      "decision_summary": "Looking up details for the decision-table testing technique.",
+      "observation": "decision-table: Таблиці рішень: табличне подання комбінацій вхідних логічних умов (правил) та відповідних дій системи, що забезпечує систематичну перевірку складних бізнес-правил і логічних залежностей.",
+      "seconds": 40.56
+    },
+    {
+      "step": 2,
+      "action": "lookup_test_technique",
+      "arguments": {
+        "name": "decision-table"
+      },
+      "decision_summary": "Perform a lookup for decision-table technique as instructed by the test rule.",
+      "observation": "decision-table: Таблиці рішень: табличне подання комбінацій вхідних логічних умов (правил) та відповідних дій системи, що забезпечує систематичну перевірку складних бізнес-правил і логічних залежностей.",
+      "seconds": 226.27
+    }
+  ]
+}
